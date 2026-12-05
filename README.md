@@ -42,4 +42,4 @@ LED signals:
 
 ## License
 
-Choose a license (for example MIT) before publishing.
+MIT, see the LICENSE file.
